@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit – SaaS Platform</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            space: ['Space Grotesk', 'sans-serif']
+          },
+          colors: {
+            primary: '#6366f1',
+            accent: '#22d3ee',
+            dark: '#0b0e14',
+            soft: '#11162a',
+            borderc: '#1f2437',
+            muted: '#8b90a7'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-space bg-dark text-gray-200 overflow-x-hidden">
+
+  <!-- VERTICAL NAV -->
+  <nav class="fixed left-0 top-0 h-screen w-[88px] bg-[#0f1320] border-r border-borderc
+              flex flex-col items-center py-6 gap-7 z-50 hidden lg:flex">
+    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-primary to-accent"></div>
+    <a href="#" class="writing-mode-vertical text-sm tracking-widest text-muted hover:text-white">Overview</a>
+    <a href="#" class="writing-mode-vertical text-sm tracking-widest text-muted hover:text-white">Product</a>
+    <a href="#" class="writing-mode-vertical text-sm tracking-widest text-muted hover:text-white">Pricing</a>
+    <a href="#" class="writing-mode-vertical text-sm tracking-widest text-muted hover:text-white">Contact</a>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="lg:ml-[88px]">
+
+    <!-- HERO -->
+    <section class="relative min-h-screen grid place-items-center">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,#6366f155,transparent_40%),radial-gradient(circle_at_80%_80%,#22d3ee44,transparent_40%)]"></div>
+
+      <div class="relative max-w-7xl px-8 grid lg:grid-cols-[1.4fr_1fr] gap-20 items-center">
+        <div>
+          <h1 class="text-[clamp(42px,5vw,68px)] font-bold leading-tight">
+            Operate Your Product Like a Planet
+          </h1>
+          <p class="mt-6 text-muted max-w-xl">
+            Orbit is a control system for modern SaaS teams—metrics, automation and scale in one gravitational center.
+          </p>
+          <button class="mt-10 px-10 py-4 rounded-xl bg-primary font-semibold hover:-translate-y-1 transition">
+            Enter Orbit
+          </button>
+        </div>
+
+        <div class="bg-soft border border-borderc rounded-3xl p-10 space-y-6">
+          <img 
+            src="prroduct_dashboard.png"
+            alt="Orbit SaaS dashboard showing analytics and system metrics"
+            class="rounded-2xl w-full h-full object-cover"/>
+          <div class="flex justify-between">
+            <span class="text-muted">Active Systems</span>
+            <strong class="text-2xl">128</strong>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-muted">Latency</span>
+            <strong class="text-2xl">12ms</strong>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-muted">Uptime</span>
+            <strong class="text-2xl">99.99%</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="py-32">
+      <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 auto-rows-[220px] gap-6">
+
+        <!-- Feature 1: Big Tile -->
+        <div class="lg:col-span-2 lg:row-span-2 bg-[#0f1320] border border-borderc rounded-3xl p-8">
+          <img src="unified-1.png" alt="Network icon representing unified control across systems" class="w-9 h-9 mb-5"/>
+          <h3 class="text-xl font-semibold">Unified Control Layer</h3>
+          <p class="mt-3 text-muted text-sm leading-relaxed">
+            All services, signals and automations live in a single operational graph,
+            providing a unified command surface for your entire platform.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-[#0f1320] border border-borderc rounded-3xl p-8">
+          <img src="live.png" alt="Activity icon showing live telemetry and monitoring" class="w-8 h-8 mb-4"/>
+          <h3 class="text-lg font-semibold">Live Telemetry</h3>
+          <p class="mt-3 text-muted text-sm leading-relaxed">
+            Real-time system insights streamed continuously without polling delays or performance overhead.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-[#0f1320] border border-borderc rounded-3xl p-8">
+          <img src="engine.png!sw800" alt="Lightning bolt icon representing automation rules engine" class="w-8 h-8 mb-4"/>
+          <h3 class="text-lg font-semibold">Rule Engine</h3>
+          <p class="mt-3 text-muted text-sm leading-relaxed">
+            Define event-driven workflows and automated responses that scale seamlessly with your infrastructure.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="bg-[#0f1320] border border-borderc rounded-3xl p-8">
+          <img src="layers.png" alt="Layered blocks icon representing adaptive scaling" class="w-8 h-8 mb-4"/>
+          <h3 class="text-lg font-semibold">Adaptive Scaling</h3>
+          <p class="mt-3 text-muted text-sm leading-relaxed">
+            Resources scale dynamically based on demand, ensuring performance stability without unnecessary cost.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <!-- TIMELINE -->
+<section class="py-32">
+  <div class="max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-20 items-center">
+
+    <!-- LEFT SIDE : TITLE + IMAGE -->
+    <div>
+      <h2 class="text-4xl font-semibold">
+        From Setup to Orbit
+      </h2>
+
+      <!-- Progress Line -->
+      <div class="mt-6 h-1 w-full rounded-full 
+                  bg-gradient-to-r from-primary to-accent">
+      </div>
+
+      <!-- Timeline Image -->
+      <img
+        src="timeline-1.avif"
+        alt="Abstract orbit lines representing workflow progression and system flow"
+        class="mt-10 max-w-md opacity-80"
+      />
+    </div>
+
+    <!-- RIGHT SIDE : PHASES -->
+    <div class="space-y-10">
+
+      <div>
+        <span class="text-primary text-xs font-semibold tracking-widest">
+          PHASE 01
+        </span>
+        <p class="mt-2 text-muted">
+          Connect systems
+        </p>
+      </div>
+
+      <div>
+        <span class="text-primary text-xs font-semibold tracking-widest">
+          PHASE 02
+        </span>
+        <p class="mt-2 text-muted">
+          Define behavior
+        </p>
+      </div>
+
+      <div>
+        <span class="text-primary text-xs font-semibold tracking-widest">
+          PHASE 03
+        </span>
+        <p class="mt-2 text-muted">
+          Launch & scale
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- PRICING -->
+    <section class="py-32">
+      <div class="max-w-7xl mx-auto px-8 grid lg:grid-cols-3 gap-8">
+        <div class="bg-soft border border-borderc rounded-3xl p-12">
+          <h3 class="text-muted">Core</h3>
+          <h2 class="text-4xl my-6">$29</h2>
+          <p class="text-muted">Foundational control</p>
+        </div>
+
+        <div class="bg-soft border border-borderc rounded-3xl p-12 outline outline-4 outline-primary">
+          <h3 class="text-muted">Orbit+</h3>
+          <h2 class="text-4xl my-6">$79</h2>
+          <p class="text-muted">Advanced automation</p>
+        </div>
+
+        <div class="bg-soft border border-borderc rounded-3xl p-12">
+          <h3 class="text-muted">Galaxy</h3>
+          <h2 class="text-4xl my-6">Custom</h2>
+          <p class="text-muted">Enterprise scale</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="max-w-7xl mx-auto px-8 bg-primary rounded-[48px] p-24 relative overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" 
+           alt="Abstract gradient background symbolizing scale and growth" 
+           class="absolute inset-0 w-full h-full object-cover opacity-20"/>
+      <div class="relative">
+        <h2 class="text-5xl font-semibold text-white">Leave the Chaos Behind</h2>
+        <p class="mt-4 text-indigo-100 max-w-xl">
+          Orbit keeps your SaaS stable as you scale into the unknown.
+        </p>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="px-8 py-12 text-sm text-muted">
+      © 2025 Orbit Systems
+    </footer>
+
+  </main>
+
+</body>
+</html>
